@@ -1,0 +1,87 @@
+/* Page Styling */
+body {
+  margin: 0;
+  padding: 40px 20px;
+  text-align: center;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f4f7fa;
+  color: #333;
+}
+
+/* Heading */
+h1 {
+  margin-bottom: 30px;
+  color: #222;
+  font-size: 2.2rem;
+}
+
+/* Game Buttons */
+.choice-button {
+  width: 120px;
+  height: 120px;
+  margin: 12px;
+  border: none;
+  border-radius: 50%;
+  background-color: white;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.choice-button:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.18);
+}
+
+.choice-button:active {
+  transform: scale(0.95);
+}
+
+/* Images */
+.choice-image {
+  height: 75px;
+  width: 75px;
+  object-fit: contain;
+}
+
+/* Result Text */
+h3 {
+  margin: 10px 0;
+  font-weight: 500;
+}
+
+#user-move,
+#computer-move {
+  color: #555;
+}
+
+#result {
+  font-size: 1.4rem;
+  font-weight: bold;
+  color: #0077cc;
+  margin-top: 20px;
+}
+
+#score {
+  margin-top: 15px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  color: #28a745;
+}
+
+/* Reset Button */
+button:last-of-type {
+  margin-top: 25px;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 8px;
+  background-color: #ff4d4d;
+  color: white;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:last-of-type:hover {
+  background-color: #e63939;
+}
